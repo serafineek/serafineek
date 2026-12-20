@@ -28,6 +28,7 @@
 ---
 ## 🚀 Projekty
 - [**🥦 Dietetyk+**](https://github.com/xserafineq/dietetykplus) – System do zarządzania salonem dietetycznym oraz bazą pacjentów.
+- [**🥦 Kaucjomat.GO**](https://github.com/serafineek/kaucjomat.GO) – Aplikacja mobilna z Polską mapą kaucjomatów.
 - [**💪 FitAura**](https://github.com/xserafineq/fitaura) – Aplikacja desktopowa, do zapisywania dziennych aktywności oraz spożytych posiłków w ciągu dnia.
 - [**🫆 System autoryzacji biometrycznej**](https://github.com/xserafineq/MeBio) - zarządzanie użytkownikami, autoryzacja za pomocą twarzy oraz głosu.
 - [**💚 Strona Gabinetu Dietetycznego**](https://paulinaserafin.pl) - Strona z własnym motywem oraz autorskim corem.
