@@ -52,9 +52,10 @@
 - **Warsztaty z optymalizacji procesów biznesowych z wykorzystaniem
 sztucznej inteligencji**
 
-## 💻 Koła Naukowe 
-**Koło Naukowe Informatyków**
-- *Projekt zespołowy - platforma do nauki języka japońskiego*
+## 💻 Uniwerystet Rzeszowski 
+**KNI (Koło Naukowe Informatyków)**
+- [**📝 Aegis**](https://github.com/Kolo-Naukowe-Informatykow-UR/Aegis) – Platforma do przeprowadzania egzaminów.
+- [**🚌 Busiarz**](https://github.com/Kolo-Naukowe-Informatykow-UR/Busiarz) – Planer podróży komunikacją publiczną dla Rzeszowa i Podkarpacia.
 ---
 
 
