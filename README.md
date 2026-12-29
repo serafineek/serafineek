@@ -38,6 +38,7 @@
 - [**💚 Strona Gabinetu Dietetycznego**](https://paulinaserafin.pl) - Strona z własnym motywem oraz autorskim corem.
 - [**🛍️ Sklep internetowy z kubkami**](https://www.kubeczkowo-wzorkowo.pl) - Sklep internetowy z dedykowanym motywem oraz autorskim kreatorem kubków 3D.
 - [**🌐 TenMc.pl**](tenmc.pl) – Strona serwera Minecraft tenmc.pl wraz z integracjami z autorskim core'em wtyczek oraz panelem administratora.
+- [**📝 Kreator CV ATS**](https://cv.tenmc.pl) – Kreator CV pod standardy systemów ATS z możliwością oceny dopasowania CV do wybranej ogłoszenia o pracę.
 - [**📊 DataMiner**](https://github.com/xserafineq/DataMiner) – Program do analizy kursu walut oraz kruszców w danym czasie.
 - [**🎿 Nasze Skoki**](https://naszeskoki.tenmc.pl) – Gra przeglądarka z prawdziwą fizyką lotu skoczka narciarskiego.
 - [**💸 Mamto**](https://github.com/xserafineq/MamTo) – Aplikacja webowa typu marketplace. 
