@@ -31,7 +31,8 @@
 - [**♻️ Kaucjomat.GO**](https://github.com/serafineek/kaucjomat.GO) – Aplikacja mobilna z Polską mapą kaucjomatów.
 - [**🎮 NeverSleep**](https://github.com/DeveloperZER0/Neversleep) – Wieloosobowa gra przeglądarkowa z dobieraniem poziomu trudności do umiejętności gracza.
 (ANFIS)
-- [**💪 FitAura**](https://github.com/xserafineq/fitaura) – Aplikacja desktopowa, do zapisywania dziennych aktywności oraz spożytych posiłków w ciągu dnia.
+- [**💪 Air-Quality-Predictor**](https://github.com/serafineek/Air-Quality-Predictor) – Aplikacja desktopowa, do zapisywania dziennych aktywności oraz spożytych posiłków w ciągu dnia.
+- [**💨 FitAura**](https://github.com/xserafineq/fitaura) – Aplikacje webowa prognozująca poziom zanieczyszczenia powietrza.
 - [**🫆 System autoryzacji biometrycznej**](https://github.com/xserafineq/MeBio) - zarządzanie użytkownikami, autoryzacja za pomocą twarzy oraz głosu.
 - [**💚 Strona Gabinetu Dietetycznego**](https://paulinaserafin.pl) - Strona z własnym motywem oraz autorskim corem.
 - [**🌐 TenMc.pl**](tenmc.pl) – Strona serwera Minecraft tenmc.pl wraz z integracjami z autorskim core'em wtyczek oraz panelem administratora.
