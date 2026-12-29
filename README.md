@@ -35,6 +35,7 @@
 - [**💨 FitAura**](https://github.com/xserafineq/fitaura) – Aplikacje webowa prognozująca poziom zanieczyszczenia powietrza.
 - [**🫆 System autoryzacji biometrycznej**](https://github.com/xserafineq/MeBio) - zarządzanie użytkownikami, autoryzacja za pomocą twarzy oraz głosu.
 - [**💚 Strona Gabinetu Dietetycznego**](https://paulinaserafin.pl) - Strona z własnym motywem oraz autorskim corem.
+- [**🛍️ Sklep internetowy z kubkami**](kubeczkowo-wzorkowo.pl) - Sklep internetowy z dedykowanym motywem oraz autorskim kreatorem kubków 3D.
 - [**🌐 TenMc.pl**](tenmc.pl) – Strona serwera Minecraft tenmc.pl wraz z integracjami z autorskim core'em wtyczek oraz panelem administratora.
 - [**📊 DataMiner**](https://github.com/xserafineq/DataMiner) – Program do analizy kursu walut oraz kruszców w danym czasie.
 - [**🎿 Nasze Skoki**](https://naszeskoki.tenmc.pl) – Gra przeglądarka z prawdziwą fizyką lotu skoczka narciarskiego.
